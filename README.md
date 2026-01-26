@@ -13,6 +13,7 @@ This Wine build comes with everything you need to start gaming immediately:
 * [Wine Gecko](https://gitlab.winehq.org/wine/wine-gecko) and [Wine Mono](https://gitlab.winehq.org/mono/wine-mono) embedded
 * [DXVK](https://github.com/doitsujin/dxvk) and [VKD3D-Proton](https://github.com/HansKristian-Work/vkd3d-proton) built-in for DirectX 8~12 to Vulkan translation
 * [DXVK-NVAPI](https://github.com/jp7677/dxvk-nvapi) for NVIDIA features support
+* [wineopenxr](https://github.com/ValveSoftware/Proton) from Proton for VR support
 * Custom patches for improved compatibility with EAC and nProtect GameGuard anti-cheat systems
 * DLSS support configuration made easy
 
